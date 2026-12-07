@@ -31,3 +31,4 @@ __pycache__/
 *.tfplan
 *.tfvars
 A*S.md
+AGENTS.md
